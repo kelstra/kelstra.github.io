@@ -1,47 +1,32 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-<loc>https://www.kelstra.com/</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/contact.html</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/blog/</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/blog/the-need-for-speed-2/</loc>
-<lastmod>2016-10-20T00:00:00+03:00</lastmod>
-</url>
-<url>
-<loc>https://www.kelstra.com/blog/the-need-for-speed/</loc>
-<lastmod>2016-09-05T00:00:00+03:00</lastmod>
-</url>
-<url>
-<loc>https://www.kelstra.com/coming-soon/eslum/</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/coming-soon/eslum/credits.html</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/coming-soon/eslum/feedback.html</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/work/eslum.html</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/work/forwac.html</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/work/kelstra.html</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/work/tumaapp.html</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/work/tumaapp/</loc>
-</url>
-<url>
-<loc>https://www.kelstra.com/work/tumaapp/usage.html</loc>
-</url>
+<?xml version="1.0" encoding="utf-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+      <loc>https://www.kelstra.com/contact/</loc>
+      <lastmod>2026-10-05</lastmod>
+    </url>
+    <url>
+      <loc>https://www.kelstra.com/</loc>
+      <lastmod>2026-10-05</lastmod>
+    </url>
+    <url>
+      <loc>https://www.kelstra.com/legal/</loc>
+      <lastmod>2026-10-14</lastmod>
+    </url>
+    <url>
+      <loc>https://www.kelstra.com/legal/privacy-policy/</loc>
+      <lastmod>2026-10-14</lastmod>
+    </url>
+    <url>
+      <loc>https://www.kelstra.com/legal/terms-of-use/</loc>
+      <lastmod>2026-10-14</lastmod>
+    </url>
+    <url>
+      <loc>https://www.kelstra.com/tools/</loc>
+      <lastmod>2026-10-25</lastmod>
+    </url>
+    <url>
+      <loc>https://www.kelstra.com/tools/green-up-calculator/</loc>
+      <lastmod>2026-11-04</lastmod>
+    </url>
 </urlset>
